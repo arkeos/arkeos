@@ -5,12 +5,13 @@
     ["Makes", "Small tools for real problems"],
     ["Code", "Python"],
     ["Runs on", "Windows, QGIS"],
-    ["Interface", "PT, EN, FR"],
+    ["Interface", "PT, EN, some FR"],
     ["License", "Free and open source"]
   ],
-  "sobre": "I put folders of articles in order, and show on a map where they come from.",
+  "sobre": "I put folders of articles in order, map where they come from, and bring digitised old maps into QGIS.",
   "projetos": [
     ["Organizador de Artigos", "arkeos/organizador-de-artigos"],
-    ["Scholar Atlas", "arkeos/Scholar-Atlas"]
+    ["Scholar Atlas", "arkeos/Scholar-Atlas"],
+    ["IIIF Maps", "arkeos/iiif_maps", "iiif_maps/metadata.txt"]
   ]
 }

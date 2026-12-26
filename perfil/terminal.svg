@@ -1,145 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 513" width="900" height="513" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
-<title>arkeos@github</title><desc>Name: António; Makes: Small tools for real problems; Code: Python; Runs on: Windows, QGIS; Interface: PT, EN, FR; License: Free and open source</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 534" width="900" height="534" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+<title>arkeos@github</title><desc>Name: António; Makes: Small tools for real problems; Code: Python; Runs on: Windows, QGIS; Interface: PT, EN, some FR; License: Free and open source</desc>
 <defs><radialGradient id="a" cx=".95" cy="1" r=".9"><stop stop-color="#0f6b6b" stop-opacity=".75"/><stop offset="1" stop-color="#0f6b6b" stop-opacity="0"/></radialGradient>
 <radialGradient id="b" cx=".1" cy="0" r=".8"><stop stop-color="#274b8f" stop-opacity=".7"/><stop offset="1" stop-color="#274b8f" stop-opacity="0"/></radialGradient></defs>
 <style>.cursor{animation:p 1.2s steps(1) infinite}@keyframes p{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
-<rect x=".5" y=".5" width="899" height="512" rx="12" fill="#0b1622"/>
-<rect x=".5" y=".5" width="899" height="512" rx="12" fill="url(#a)"/>
-<rect x=".5" y=".5" width="899" height="512" rx="12" fill="url(#b)" stroke="#3b5566"/>
+<rect x=".5" y=".5" width="899" height="533" rx="12" fill="#0b1622"/>
+<rect x=".5" y=".5" width="899" height="533" rx="12" fill="url(#a)"/>
+<rect x=".5" y=".5" width="899" height="533" rx="12" fill="url(#b)" stroke="#3b5566"/>
 <path d="M1 42H899" stroke="#fff" stroke-opacity=".14"/>
 <circle cx="24" cy="22" r="5.5" fill="#5aaef0"/><circle cx="42" cy="22" r="5.5" fill="#f2b134"/><circle cx="60" cy="22" r="5.5" fill="#3fd0a4"/>
 <text x="82" y="26.5" fill="#e8eef2" font-size="13" >README.md</text>
 <text x="876" y="26.5" fill="#8fa3b3" font-size="13" text-anchor="end">~/arkeos</text>
-<text x="28" y="120.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .     .  . ..     ...                    . ....    .....  </text>
-<text x="28" y="128.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .  .....    .  ...                   ...............  </text>
-<text x="28" y="137.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     ...... ...  .    ...                   ........         </text>
-<text x="28" y="145.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     ..........  .     ...      ...         .... ....          </text>
-<text x="28" y="153.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .  ....   ...     .   ...  .....        ..... .. ...        </text>
-<text x="28" y="162.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .   ....   ....   .     ...........       .. .. .....         </text>
-<text x="28" y="170.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     ....      . .     .    ....  ..       .. ....   .         </text>
-<text x="28" y="178.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    . ...      ..     .     . ..  ....     ..... .              </text>
-<text x="28" y="187.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .   .... .  ...   .     .   .   ...    .... .  ..             </text>
-<text x="28" y="195.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.    ..... .    ...     .     .  . . .  ...........             </text>
-<text x="28" y="203.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ...    .      ..   .     . .. ..................             </text>
-<text x="28" y="211.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ....    ....    ...     . ....   ........    .                </text>
-<text x="28" y="220.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">. ..     .....     ..   ........        .                       </text>
-<text x="28" y="228.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ...     ...      ....  ..                                     </text>
-<text x="28" y="236.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ...    ....        .. ..                                      </text>
-<text x="28" y="245.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">. .    ....          ....                                       </text>
-<text x="28" y="253.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ............      .....                                       </text>
-<text x="28" y="261.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ....  ....     ....                                           </text>
-<text x="28" y="270.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .  . ..........                                           </text>
-<text x="28" y="278.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .    ....... ..                                             </text>
-<text x="28" y="286.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     . ......                                                </text>
-<text x="28" y="294.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .   ..                                                    </text>
-<text x="28" y="303.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .....                                                 </text>
-<text x="28" y="311.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .    ...                                                </text>
-<text x="28" y="319.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .     .  ..                                               </text>
-<text x="28" y="328.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .     ..                   ..                         </text>
-<text x="28" y="336.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .     . .                    ...                      ..</text>
-<text x="28" y="344.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.    ............              ...    ....                    ..</text>
-<text x="28" y="353.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ..         .        ...  ......    .....                 .. </text>
-<text x="28" y="361.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..                 ......... ..     ......              ... </text>
-<text x="28" y="369.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.   ..                  .     .. ....      .....             ...</text>
-<text x="28" y="377.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ..               ...    . ..... ....    ....                </text>
-<text x="28" y="386.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..             ........   .   .   ...   . ..       ........ </text>
-<text x="28" y="394.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.  ..             ....  ...   .. .. .   ... .....    .....      </text>
-<text x="28" y="402.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ..              ......   . .....  ...... ... ..   ......     </text>
-<text x="28" y="411.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..            ....    .    ...  .. ..  ..   ...  .  ...     </text>
-<text x="28" y="419.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.   .           ... ............. .....   ..    ...  .......    </text>
-<text x="28" y="427.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .....   .........              ........   .   ... ......... </text>
-<text x="28" y="436.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .. .......                 .. ....  .     . ............</text>
-<text x="28" y="444.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     . .                          ..     .     .    ........   </text>
-<text x="28" y="120.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                     ++:+++                     </text>
-<text x="28" y="128.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      ++++                      </text>
-<text x="28" y="137.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      +++                       </text>
-<text x="28" y="145.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      +++                       </text>
-<text x="28" y="153.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                       ++                     ++</text>
-<text x="28" y="162.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                        ++                ++++++</text>
-<text x="28" y="170.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                          +++++:</text>
-<text x="28" y="178.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                         ++:::::</text>
-<text x="28" y="187.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                         ++:::::</text>
-<text x="28" y="195.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     +++++::::::</text>
-<text x="28" y="203.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     ++++:::::::</text>
-<text x="28" y="211.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     ++:::::::::</text>
-<text x="28" y="220.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                    ++::::::::::</text>
-<text x="28" y="228.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                             +   +++++::::::::::</text>
-<text x="28" y="236.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                     ++   ++++++++++::::::::::::</text>
-<text x="28" y="245.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                            +   +++++++++++++:++++::::::::::::::</text>
-<text x="28" y="253.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ++++++++++:+++++:::::::::::::::::::::</text>
-<text x="28" y="261.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ++++:::::::::::::::::::::::::::::::::</text>
-<text x="28" y="270.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                          +++:::::::::::::::::::::::::::::::::::</text>
-<text x="28" y="278.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                       +++++::::::::::::::::::::::::::::::::::::</text>
-<text x="28" y="286.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                      ++++:::::::::::::::::::::::::::::::::::::+</text>
-<text x="28" y="294.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++:::::::::::::++++:::::::::::::::::::::++</text>
-<text x="28" y="303.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  ++++:::::::::::::++++++++::::::::::::::::::+++</text>
-<text x="28" y="311.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++::::::::::++++++    +++::::::::::::::::++  </text>
-<text x="28" y="319.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++:::+::::+++++++       ++::::::::::::::++   </text>
-<text x="28" y="328.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++++++++    +        ++++:::::::::::++    </text>
-<text x="28" y="336.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++   +                 ++++:::::::::++    </text>
-<text x="28" y="344.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++                         +++:::::::++     </text>
-<text x="28" y="353.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++                            ++:::+++++     </text>
-<text x="28" y="361.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  +++                             ++++++++      </text>
-<text x="28" y="369.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        +++++++++++                               ++            </text>
-<text x="28" y="377.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++++++++++                                +             </text>
-<text x="28" y="386.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++:::::++                                               </text>
-<text x="28" y="394.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++::::++                                                </text>
-<text x="28" y="402.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++++++++                                              ++</text>
-<text x="28" y="411.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">           +                                                   +</text>
-<text x="28" y="444.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++++++++++                                </text>
-<text x="28" y="120.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #          ###====#==      =### #    ####     ##</text>
-<text x="28" y="128.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                            #=====##==    ===##               ##</text>
-<text x="28" y="137.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">              #             #===#####=   ===###        #######==</text>
-<text x="28" y="145.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ##==##   #=   =###         ##========</text>
-<text x="28" y="153.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">           ###               ##     #==  ==#        #   #=====  </text>
-<text x="28" y="162.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          ###                        #==  =#  #        #==      </text>
-<text x="28" y="170.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          ######                 ##  #=====#  #    ### #==      </text>
-<text x="28" y="178.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         ###=##                 ##    #==##       ##=###=       </text>
-<text x="28" y="187.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          # ##                 #=#   ####          ======       </text>
-<text x="28" y="195.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          # ####               ## # # ##           #=           </text>
-<text x="28" y="203.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #### ####=#               #                  #=           </text>
-<text x="28" y="211.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #==#    #=##              ###        #### #=#==           </text>
-<text x="28" y="220.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ##==#     #==##             ######## ###========            </text>
-<text x="28" y="228.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #===#   ##===#        #####=#======#==== ===               </text>
-<text x="28" y="236.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #=##    #====###     #==========  ===                      </text>
-<text x="28" y="245.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ####    #####===##    #== ===                                </text>
-<text x="28" y="253.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">              ###==#     #=                                     </text>
-<text x="28" y="261.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">            #####    ###===                                     </text>
-<text x="28" y="270.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          #          #====                                      </text>
-<text x="28" y="278.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #  ##==                                         </text>
-<text x="28" y="286.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                ###===                                          </text>
-<text x="28" y="294.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">            #####===                                            </text>
-<text x="28" y="303.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">               ##=                                              </text>
-<text x="28" y="311.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #==                  ====                     ==</text>
-<text x="28" y="319.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 #=                 ==##===                  ==#</text>
-<text x="28" y="328.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  #=          ==== =#  ###=                 ==##</text>
-<text x="28" y="336.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 ##=    === ===##===#   ##===               =#  </text>
-<text x="28" y="344.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 #==  ==#====##   #==#    ##===            ==#  </text>
-<text x="28" y="353.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ######### #==  ==#   ##      ===#     ##===          =#   </text>
-<text x="28" y="361.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ============   ==         #  ##==#      ##==        =#    </text>
-<text x="28" y="369.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ==           ===##        #    ##=###     #=  ========#   </text>
-<text x="28" y="377.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #=          =##                   #=##    #= ===##########</text>
-<text x="28" y="386.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ==         =#            #=#       ### #  #===###        #</text>
-<text x="28" y="394.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #==        ==    ##        #          #     #==#     ##====</text>
-<text x="28" y="402.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #==        ==#                        #      ###      #==  </text>
-<text x="28" y="411.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ===== =====#                    #  ##        ## ##   ##== </text>
-<text x="28" y="419.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #####=====#                 #     ###         ##       ##==</text>
-<text x="28" y="427.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         ###         ############=#                  #         #</text>
-<text x="28" y="436.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          #       ##==============#                             </text>
-<text x="28" y="444.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         #=######===            ==#                             </text>
-<path d="M56.5 402.2Q94.2 296.7 132.0 249.5" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
-<path d="M56.5 402.2Q104.4 308.3 152.2 284.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M132.0 249.5Q188.4 203.1 244.8 235.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M152.2 284.0Q194.8 293.7 237.3 367.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
-<path d="M237.3 367.0Q284.3 354.1 331.3 409.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M244.8 235.8Q288.1 290.6 331.3 409.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
-<path d="M56.5 402.2Q146.9 325.9 237.3 367.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
-<circle cx="56.5" cy="402.2" r="5" fill="#f2b134" stroke="#fff" stroke-width="1.5"/>
-<circle cx="132.0" cy="249.5" r="5" fill="#5aaef0" stroke="#fff" stroke-width="1.5"/>
-<circle cx="152.2" cy="284.0" r="5" fill="#3fd0a4" stroke="#fff" stroke-width="1.5"/>
-<circle cx="244.8" cy="235.8" r="5" fill="#5aaef0" stroke="#fff" stroke-width="1.5"/>
-<circle cx="237.3" cy="367.0" r="5" fill="#f2b134" stroke="#fff" stroke-width="1.5"/>
-<circle cx="331.3" cy="409.8" r="5" fill="#3fd0a4" stroke="#fff" stroke-width="1.5"/>
+<text x="28" y="130.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .     .  . ..     ...                    . ....    .....  </text>
+<text x="28" y="138.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .  .....    .  ...                   ...............  </text>
+<text x="28" y="147.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     ...... ...  .    ...                   ........         </text>
+<text x="28" y="155.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     ..........  .     ...      ...         .... ....          </text>
+<text x="28" y="163.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .  ....   ...     .   ...  .....        ..... .. ...        </text>
+<text x="28" y="172.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .   ....   ....   .     ...........       .. .. .....         </text>
+<text x="28" y="180.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     ....      . .     .    ....  ..       .. ....   .         </text>
+<text x="28" y="188.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    . ...      ..     .     . ..  ....     ..... .              </text>
+<text x="28" y="197.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .   .... .  ...   .     .   .   ...    .... .  ..             </text>
+<text x="28" y="205.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.    ..... .    ...     .     .  . . .  ...........             </text>
+<text x="28" y="213.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ...    .      ..   .     . .. ..................             </text>
+<text x="28" y="221.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ....    ....    ...     . ....   ........    .                </text>
+<text x="28" y="230.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">. ..     .....     ..   ........        .                       </text>
+<text x="28" y="238.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ...     ...      ....  ..                                     </text>
+<text x="28" y="246.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ...    ....        .. ..                                      </text>
+<text x="28" y="255.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">. .    ....          ....                                       </text>
+<text x="28" y="263.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ............      .....                                       </text>
+<text x="28" y="271.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  ....  ....     ....                                           </text>
+<text x="28" y="280.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .  . ..........                                           </text>
+<text x="28" y="288.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .    ....... ..                                             </text>
+<text x="28" y="296.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     . ......                                                </text>
+<text x="28" y="304.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .   ..                                                    </text>
+<text x="28" y="313.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .....                                                 </text>
+<text x="28" y="321.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .    ...                                                </text>
+<text x="28" y="329.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     .     .  ..                                               </text>
+<text x="28" y="338.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .     .     ..                   ..                         </text>
+<text x="28" y="346.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .     . .                    ...                      ..</text>
+<text x="28" y="354.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.    ............              ...    ....                    ..</text>
+<text x="28" y="363.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ..         .        ...  ......    .....                 .. </text>
+<text x="28" y="371.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..                 ......... ..     ......              ... </text>
+<text x="28" y="379.6" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.   ..                  .     .. ....      .....             ...</text>
+<text x="28" y="387.9" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ..               ...    . ..... ....    ....                </text>
+<text x="28" y="396.2" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..             ........   .   .   ...   . ..       ........ </text>
+<text x="28" y="404.5" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.  ..             ....  ...   .. .. .   ... .....    .....      </text>
+<text x="28" y="412.8" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ..              ......   . .....  ...... ... ..   ......     </text>
+<text x="28" y="421.1" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  . ..            ....    .    ...  .. ..  ..   ...  .  ...     </text>
+<text x="28" y="429.4" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.   .           ... ............. .....   ..    ...  .......    </text>
+<text x="28" y="437.7" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    .....   .........              ........   .   ... ......... </text>
+<text x="28" y="446.0" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">  .     .. .......                 .. ....  .     . ............</text>
+<text x="28" y="454.3" fill="#36566b" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">.     . .                          ..     .     .    ........   </text>
+<text x="28" y="130.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                     ++:+++                     </text>
+<text x="28" y="138.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      ++++                      </text>
+<text x="28" y="147.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      +++                       </text>
+<text x="28" y="155.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                      +++                       </text>
+<text x="28" y="163.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                       ++                     ++</text>
+<text x="28" y="172.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                        ++                ++++++</text>
+<text x="28" y="180.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                          +++++:</text>
+<text x="28" y="188.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                         ++:::::</text>
+<text x="28" y="197.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                         ++:::::</text>
+<text x="28" y="205.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     +++++::::::</text>
+<text x="28" y="213.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     ++++:::::::</text>
+<text x="28" y="221.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                     ++:::::::::</text>
+<text x="28" y="230.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                                    ++::::::::::</text>
+<text x="28" y="238.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                             +   +++++::::::::::</text>
+<text x="28" y="246.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                                     ++   ++++++++++::::::::::::</text>
+<text x="28" y="255.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                            +   +++++++++++++:++++::::::::::::::</text>
+<text x="28" y="263.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ++++++++++:+++++:::::::::::::::::::::</text>
+<text x="28" y="271.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ++++:::::::::::::::::::::::::::::::::</text>
+<text x="28" y="280.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                          +++:::::::::::::::::::::::::::::::::::</text>
+<text x="28" y="288.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                       +++++::::::::::::::::::::::::::::::::::::</text>
+<text x="28" y="296.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                      ++++:::::::::::::::::::::::::::::::::::::+</text>
+<text x="28" y="304.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++:::::::::::::++++:::::::::::::::::::::++</text>
+<text x="28" y="313.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  ++++:::::::::::::++++++++::::::::::::::::::+++</text>
+<text x="28" y="321.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++::::::::::++++++    +++::::::::::::::::++  </text>
+<text x="28" y="329.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++:::+::::+++++++       ++::::::::::::::++   </text>
+<text x="28" y="338.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++++++++    +        ++++:::::::::::++    </text>
+<text x="28" y="346.4" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++   +                 ++++:::::::::++    </text>
+<text x="28" y="354.7" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++                         +++:::::::++     </text>
+<text x="28" y="363.0" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                   ++                            ++:::+++++     </text>
+<text x="28" y="371.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  +++                             ++++++++      </text>
+<text x="28" y="379.6" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        +++++++++++                               ++            </text>
+<text x="28" y="387.9" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++++++++++                                +             </text>
+<text x="28" y="396.2" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++:::::++                                               </text>
+<text x="28" y="404.5" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++::::++                                                </text>
+<text x="28" y="412.8" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">        ++++++++                                              ++</text>
+<text x="28" y="421.1" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">           +                                                   +</text>
+<text x="28" y="454.3" fill="#5c8fa3" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                    ++++++++++++                                </text>
+<text x="28" y="130.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #          ###====#==      =### #    ####     ##</text>
+<text x="28" y="138.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                            #=====##==    ===##               ##</text>
+<text x="28" y="147.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">              #             #===#####=   ===###        #######==</text>
+<text x="28" y="155.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                           ##==##   #=   =###         ##========</text>
+<text x="28" y="163.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">           ###               ##     #==  ==#        #   #=====  </text>
+<text x="28" y="172.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          ###                        #==  =#  #        #==      </text>
+<text x="28" y="180.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          ######                 ##  #=====#  #    ### #==      </text>
+<text x="28" y="188.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         ###=##                 ##    #==##       ##=###=       </text>
+<text x="28" y="197.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          # ##                 #=#   ####          ======       </text>
+<text x="28" y="205.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          # ####               ## # # ##           #=           </text>
+<text x="28" y="213.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #### ####=#               #                  #=           </text>
+<text x="28" y="221.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #==#    #=##              ###        #### #=#==           </text>
+<text x="28" y="230.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">    ##==#     #==##             ######## ###========            </text>
+<text x="28" y="238.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #===#   ##===#        #####=#======#==== ===               </text>
+<text x="28" y="246.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #=##    #====###     #==========  ===                      </text>
+<text x="28" y="255.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">   ####    #####===##    #== ===                                </text>
+<text x="28" y="263.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">              ###==#     #=                                     </text>
+<text x="28" y="271.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">            #####    ###===                                     </text>
+<text x="28" y="280.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          #          #====                                      </text>
+<text x="28" y="288.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #  ##==                                         </text>
+<text x="28" y="296.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                ###===                                          </text>
+<text x="28" y="304.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">            #####===                                            </text>
+<text x="28" y="313.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">               ##=                                              </text>
+<text x="28" y="321.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                #==                  ====                     ==</text>
+<text x="28" y="329.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 #=                 ==##===                  ==#</text>
+<text x="28" y="338.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                  #=          ==== =#  ###=                 ==##</text>
+<text x="28" y="346.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 ##=    === ===##===#   ##===               =#  </text>
+<text x="28" y="354.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">                 #==  ==#====##   #==#    ##===            ==#  </text>
+<text x="28" y="363.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ######### #==  ==#   ##      ===#     ##===          =#   </text>
+<text x="28" y="371.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ============   ==         #  ##==#      ##==        =#    </text>
+<text x="28" y="379.6" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ==           ===##        #    ##=###     #=  ========#   </text>
+<text x="28" y="387.9" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      #=          =##                   #=##    #= ===##########</text>
+<text x="28" y="396.2" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ==         =#            #=#       ### #  #===###        #</text>
+<text x="28" y="404.5" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #==        ==    ##        #          #     #==#     ##====</text>
+<text x="28" y="412.8" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #==        ==#                        #      ###      #==  </text>
+<text x="28" y="421.1" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">      ===== =====#                    #  ##        ## ##   ##== </text>
+<text x="28" y="429.4" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">     #####=====#                 #     ###         ##       ##==</text>
+<text x="28" y="437.7" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         ###         ############=#                  #         #</text>
+<text x="28" y="446.0" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">          #       ##==============#                             </text>
+<text x="28" y="454.3" fill="#a9d9ea" font-size="8.1" textLength="356" lengthAdjust="spacingAndGlyphs">         #=######===            ==#                             </text>
+<path d="M56.5 412.2Q94.2 306.7 132.0 259.5" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+<path d="M56.5 412.2Q104.4 318.3 152.2 294.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M132.0 259.5Q188.4 213.1 244.8 245.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M152.2 294.0Q194.8 303.7 237.3 377.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+<path d="M237.3 377.0Q284.3 364.1 331.3 419.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M244.8 245.8Q288.1 300.6 331.3 419.8" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+<path d="M56.5 412.2Q146.9 335.9 237.3 377.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="56.5" cy="412.2" r="5" fill="#f2b134" stroke="#fff" stroke-width="1.5"/>
+<circle cx="132.0" cy="259.5" r="5" fill="#5aaef0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="152.2" cy="294.0" r="5" fill="#3fd0a4" stroke="#fff" stroke-width="1.5"/>
+<circle cx="244.8" cy="245.8" r="5" fill="#5aaef0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="237.3" cy="377.0" r="5" fill="#f2b134" stroke="#fff" stroke-width="1.5"/>
+<circle cx="331.3" cy="419.8" r="5" fill="#3fd0a4" stroke="#fff" stroke-width="1.5"/>
 <text x="412" y="78" fill="#f2b134" font-size="13" font-weight="700">arkeos@github</text>
 <path d="M523 74H872" stroke="#f2b134" stroke-opacity=".35"/>
 <text x="412" y="99" fill="#3fd0a4" font-size="13" >Name</text>
@@ -155,15 +155,15 @@
 <text x="872" y="162" fill="#e8eef2" font-size="13" text-anchor="end">Windows, QGIS</text>
 <path d="M475 159H761" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="412" y="183" fill="#3fd0a4" font-size="13" >Interface</text>
-<text x="872" y="183" fill="#e8eef2" font-size="13" text-anchor="end">PT, EN, FR</text>
-<path d="M491 180H785" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="872" y="183" fill="#e8eef2" font-size="13" text-anchor="end">PT, EN, some FR</text>
+<path d="M491 180H745" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="412" y="204" fill="#3fd0a4" font-size="13" >License</text>
 <text x="872" y="204" fill="#e8eef2" font-size="13" text-anchor="end">Free and open source</text>
 <path d="M475 201H705" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="412" y="237.6" fill="#f2b134" font-size="13" font-weight="700">about</text>
 <path d="M460 233.6H872" stroke="#f2b134" stroke-opacity=".35"/>
-<text x="412" y="258.6" fill="#e8eef2" font-size="13" >I put folders of articles in order, and show on a map</text>
-<text x="412" y="279.6" fill="#e8eef2" font-size="13" >where they come from.</text>
+<text x="412" y="258.6" fill="#e8eef2" font-size="13" >I put folders of articles in order, map where they come</text>
+<text x="412" y="279.6" fill="#e8eef2" font-size="13" >from, and bring digitised old maps into QGIS.</text>
 <text x="412" y="313.20000000000005" fill="#f2b134" font-size="13" font-weight="700">latest versions</text>
 <path d="M539 309.20000000000005H872" stroke="#f2b134" stroke-opacity=".35"/>
 <text x="412" y="334.20000000000005" fill="#3fd0a4" font-size="13" >Organizador de Artigos</text>
@@ -172,17 +172,20 @@
 <text x="412" y="355.20000000000005" fill="#3fd0a4" font-size="13" >Scholar Atlas</text>
 <text x="872" y="355.20000000000005" fill="#e8eef2" font-size="13" text-anchor="end">1.0.0</text>
 <path d="M523 352.20000000000005H824" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="412" y="388.80000000000007" fill="#f2b134" font-size="13" font-weight="700">github</text>
-<path d="M468 384.80000000000007H872" stroke="#f2b134" stroke-opacity=".35"/>
-<text x="412" y="409.80000000000007" fill="#3fd0a4" font-size="13" >Repos</text>
-<text x="872" y="409.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">4</text>
-<path d="M460 406.80000000000007H856" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="412" y="430.80000000000007" fill="#3fd0a4" font-size="13" >Contributions (1 year)</text>
-<text x="872" y="430.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">49</text>
-<path d="M594 427.80000000000007H848" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="412" y="451.80000000000007" fill="#3fd0a4" font-size="13" >On GitHub since</text>
-<text x="872" y="451.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">2014</text>
-<path d="M539 448.80000000000007H832" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="412" y="485.4000000000001" fill="#3fd0a4" font-size="13" font-weight="700">$</text>
-<rect class="cursor" x="428" y="474" width="8" height="14" fill="#e8eef2"/>
+<text x="412" y="376.20000000000005" fill="#3fd0a4" font-size="13" >IIIF Maps</text>
+<text x="872" y="376.20000000000005" fill="#e8eef2" font-size="13" text-anchor="end">0.4.1 (prototype)</text>
+<path d="M491 373.20000000000005H729" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="412" y="409.80000000000007" fill="#f2b134" font-size="13" font-weight="700">github</text>
+<path d="M468 405.80000000000007H872" stroke="#f2b134" stroke-opacity=".35"/>
+<text x="412" y="430.80000000000007" fill="#3fd0a4" font-size="13" >Repos</text>
+<text x="872" y="430.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">4</text>
+<path d="M460 427.80000000000007H856" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="412" y="451.80000000000007" fill="#3fd0a4" font-size="13" >Contributions (1 year)</text>
+<text x="872" y="451.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">49</text>
+<path d="M594 448.80000000000007H848" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="412" y="472.80000000000007" fill="#3fd0a4" font-size="13" >On GitHub since</text>
+<text x="872" y="472.80000000000007" fill="#e8eef2" font-size="13" text-anchor="end">2014</text>
+<path d="M539 469.80000000000007H832" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="412" y="506.4000000000001" fill="#3fd0a4" font-size="13" font-weight="700">$</text>
+<rect class="cursor" x="428" y="495" width="8" height="14" fill="#e8eef2"/>
 </svg>

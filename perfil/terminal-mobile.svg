@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 954" width="440" height="954" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
-<title>arkeos@github</title><desc>Name: António; Makes: Small tools for real problems; Code: Python; Runs on: Windows, QGIS; Interface: PT, EN, FR; License: Free and open source</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 1000" width="440" height="1000" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+<title>arkeos@github</title><desc>Name: António; Makes: Small tools for real problems; Code: Python; Runs on: Windows, QGIS; Interface: PT, EN, some FR; License: Free and open source</desc>
 <defs><radialGradient id="a" cx=".95" cy="1" r=".9"><stop stop-color="#0f6b6b" stop-opacity=".75"/><stop offset="1" stop-color="#0f6b6b" stop-opacity="0"/></radialGradient>
 <radialGradient id="b" cx=".1" cy="0" r=".8"><stop stop-color="#274b8f" stop-opacity=".7"/><stop offset="1" stop-color="#274b8f" stop-opacity="0"/></radialGradient></defs>
 <style>.cursor{animation:p 1.2s steps(1) infinite}@keyframes p{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
-<rect x=".5" y=".5" width="439" height="953" rx="12" fill="#0b1622"/>
-<rect x=".5" y=".5" width="439" height="953" rx="12" fill="url(#a)"/>
-<rect x=".5" y=".5" width="439" height="953" rx="12" fill="url(#b)" stroke="#3b5566"/>
+<rect x=".5" y=".5" width="439" height="999" rx="12" fill="#0b1622"/>
+<rect x=".5" y=".5" width="439" height="999" rx="12" fill="url(#a)"/>
+<rect x=".5" y=".5" width="439" height="999" rx="12" fill="url(#b)" stroke="#3b5566"/>
 <path d="M1 42H439" stroke="#fff" stroke-opacity=".14"/>
 <circle cx="24" cy="22" r="5.5" fill="#5aaef0"/><circle cx="42" cy="22" r="5.5" fill="#f2b134"/><circle cx="60" cy="22" r="5.5" fill="#3fd0a4"/>
 <text x="82" y="26.5" fill="#e8eef2" font-size="13" >README.md</text>
@@ -155,34 +155,38 @@
 <text x="416" y="572" fill="#e8eef2" font-size="14" text-anchor="end">Windows, QGIS</text>
 <path d="M92 569H296" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="24" y="595" fill="#3fd0a4" font-size="14" >Interface</text>
-<text x="416" y="595" fill="#e8eef2" font-size="14" text-anchor="end">PT, EN, FR</text>
-<path d="M109 592H322" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="416" y="595" fill="#e8eef2" font-size="14" text-anchor="end">PT, EN, some FR</text>
+<path d="M109 592H279" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="24" y="618" fill="#3fd0a4" font-size="14" >License</text>
 <text x="416" y="618" fill="#e8eef2" font-size="14" text-anchor="end">Free and open source</text>
 <path d="M92 615H237" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
 <text x="24" y="654.8" fill="#f2b134" font-size="14" font-weight="700">about</text>
 <path d="M75 650.8H416" stroke="#f2b134" stroke-opacity=".35"/>
-<text x="24" y="677.8" fill="#e8eef2" font-size="14" >I put folders of articles in order, and show</text>
-<text x="24" y="700.8" fill="#e8eef2" font-size="14" >on a map where they come from.</text>
-<text x="24" y="737.5999999999999" fill="#f2b134" font-size="14" font-weight="700">latest versions</text>
-<path d="M161 733.5999999999999H416" stroke="#f2b134" stroke-opacity=".35"/>
-<text x="24" y="760.5999999999999" fill="#3fd0a4" font-size="14" >Organizador de Artigos</text>
-<text x="416" y="760.5999999999999" fill="#e8eef2" font-size="14" text-anchor="end">0.19.2 (test)</text>
-<path d="M220 757.5999999999999H296" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="24" y="783.5999999999999" fill="#3fd0a4" font-size="14" >Scholar Atlas</text>
-<text x="416" y="783.5999999999999" fill="#e8eef2" font-size="14" text-anchor="end">1.0.0</text>
-<path d="M144 780.5999999999999H365" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="24" y="820.3999999999999" fill="#f2b134" font-size="14" font-weight="700">github</text>
-<path d="M84 816.3999999999999H416" stroke="#f2b134" stroke-opacity=".35"/>
-<text x="24" y="843.3999999999999" fill="#3fd0a4" font-size="14" >Repos</text>
-<text x="416" y="843.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">4</text>
-<path d="M75 840.3999999999999H399" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="24" y="866.3999999999999" fill="#3fd0a4" font-size="14" >Contributions (1 year)</text>
-<text x="416" y="866.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">49</text>
-<path d="M220 863.3999999999999H390" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="24" y="889.3999999999999" fill="#3fd0a4" font-size="14" >On GitHub since</text>
-<text x="416" y="889.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">2014</text>
-<path d="M161 886.3999999999999H373" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
-<text x="24" y="926.1999999999998" fill="#3fd0a4" font-size="14" font-weight="700">$</text>
-<rect class="cursor" x="41" y="914" width="8" height="15" fill="#e8eef2"/>
+<text x="24" y="677.8" fill="#e8eef2" font-size="14" >I put folders of articles in order, map where</text>
+<text x="24" y="700.8" fill="#e8eef2" font-size="14" >they come from, and bring digitised old maps</text>
+<text x="24" y="723.8" fill="#e8eef2" font-size="14" >into QGIS.</text>
+<text x="24" y="760.5999999999999" fill="#f2b134" font-size="14" font-weight="700">latest versions</text>
+<path d="M161 756.5999999999999H416" stroke="#f2b134" stroke-opacity=".35"/>
+<text x="24" y="783.5999999999999" fill="#3fd0a4" font-size="14" >Organizador de Artigos</text>
+<text x="416" y="783.5999999999999" fill="#e8eef2" font-size="14" text-anchor="end">0.19.2 (test)</text>
+<path d="M220 780.5999999999999H296" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="806.5999999999999" fill="#3fd0a4" font-size="14" >Scholar Atlas</text>
+<text x="416" y="806.5999999999999" fill="#e8eef2" font-size="14" text-anchor="end">1.0.0</text>
+<path d="M144 803.5999999999999H365" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="829.5999999999999" fill="#3fd0a4" font-size="14" >IIIF Maps</text>
+<text x="416" y="829.5999999999999" fill="#e8eef2" font-size="14" text-anchor="end">0.4.1 (prototype)</text>
+<path d="M109 826.5999999999999H262" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="866.3999999999999" fill="#f2b134" font-size="14" font-weight="700">github</text>
+<path d="M84 862.3999999999999H416" stroke="#f2b134" stroke-opacity=".35"/>
+<text x="24" y="889.3999999999999" fill="#3fd0a4" font-size="14" >Repos</text>
+<text x="416" y="889.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">4</text>
+<path d="M75 886.3999999999999H399" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="912.3999999999999" fill="#3fd0a4" font-size="14" >Contributions (1 year)</text>
+<text x="416" y="912.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">49</text>
+<path d="M220 909.3999999999999H390" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="935.3999999999999" fill="#3fd0a4" font-size="14" >On GitHub since</text>
+<text x="416" y="935.3999999999999" fill="#e8eef2" font-size="14" text-anchor="end">2014</text>
+<path d="M161 932.3999999999999H373" stroke="#46606f" stroke-width="1.5" stroke-dasharray="0 6" stroke-linecap="round"/>
+<text x="24" y="972.1999999999998" fill="#3fd0a4" font-size="14" font-weight="700">$</text>
+<rect class="cursor" x="41" y="960" width="8" height="15" fill="#e8eef2"/>
 </svg>

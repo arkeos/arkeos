@@ -4,8 +4,10 @@ Textos: perfil/config.json. Desenho: perfil/arte.txt.
 Com uma fotografia em perfil/retrato.jpg (ou .png), o mapa dá lugar ao retrato.
 Os números vêm da API do GitHub; sem GITHUB_TOKEN ficam os de perfil/dados.json.
 """
+import base64
 import json
 import os
+import re
 import textwrap
 import urllib.request
 from html import escape
@@ -43,10 +45,16 @@ def obter_dados(config):
         raise SystemExit(f"A API do GitHub devolveu um erro: {resposta['errors']}")
     u = resposta["data"]["user"]
     versoes = {}
-    for nome, repo in config["projetos"]:
+    for nome, repo, *metadados in config["projetos"]:
         lancamentos = pedir(f"https://api.github.com/repos/{repo}/releases?per_page=1", token)
         if lancamentos:
             versoes[nome] = lancamentos[0]["tag_name"]
+        elif metadados:  # sem lançamentos: versão escrita no metadata.txt do plugin
+            conteudo = pedir(f"https://api.github.com/repos/{repo}/contents/{metadados[0]}", token)
+            texto_md = base64.b64decode(conteudo["content"]).decode("utf-8")
+            versao = re.search(r"^version=(\S+)", texto_md, re.M)
+            if versao:
+                versoes[nome] = f"proto-{versao[1]}"
     dados = {
         "Repos": u["repositories"]["totalCount"],
         "Stars": sum(n["stargazerCount"] for n in u["repositories"]["nodes"]),
@@ -139,8 +147,9 @@ def desenhar(config, dados, movel):
         titulo("latest versions", y)
         for nome, versao in dados["versoes"].items():
             y += lin
-            limpa = versao.removeprefix("teste-").removeprefix("v")
-            par(nome, limpa + (" (test)" if versao.startswith("teste") else ""), y, x0, x1)
+            estado = " (test)" if versao.startswith("teste-") else " (prototype)" if versao.startswith("proto-") else ""
+            limpa = versao.removeprefix("teste-").removeprefix("proto-").removeprefix("v")
+            par(nome, limpa + estado, y, x0, x1)
     y += lin * 1.6
     titulo("github", y)
     numeros = [(k, f"{v:,}" if "since" not in k else v) for k, v in dados.items() if k != "versoes" and v]
