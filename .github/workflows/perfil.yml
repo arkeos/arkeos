@@ -1,0 +1,28 @@
+name: Atualizar perfil
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["perfil/config.json", "perfil/gerar.py", "perfil/arte.txt", "perfil/retrato.*", ".github/workflows/perfil.yml"]
+permissions:
+  contents: write
+concurrency: perfil
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --user --break-system-packages pillow
+      - run: python3 perfil/gerar.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar se mudou
+        run: |
+          git add perfil/dados.json perfil/terminal.svg perfil/terminal-mobile.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualizar dados do perfil"
+          git push

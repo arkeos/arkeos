@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="perfil/terminal-mobile.svg">
+  <img src="perfil/terminal.svg" width="100%" alt="Terminal window with a map of Europe drawn in characters and a summary of the profile: António makes small tools for real problems, free and open source.">
+</picture>
+
 # Hi, I'm António
 
 I like making small tools that solve a real problem. The two here begin with something most researchers have: a folder full of articles in PDF. One puts the folder in order. The other shows, on a map, where the articles come from and how their authors' institutions are connected.
