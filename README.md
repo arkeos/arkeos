@@ -15,15 +15,17 @@ I work on them in my free time, for the pleasure of it. They are free and open s
 
 | | Use it to | Runs on |
 |---|---|---|
-| [**Organizador de Artigos**](https://github.com/arkeos/organizador-de-artigos) | Sort the articles by topic and export the references | Windows 10 and 11 |
+| [**PaperGrove**](https://github.com/arkeos/PaperGrove) | Sort the articles by topic and export the references | Windows 10 and 11 |
 | [**Scholar Atlas**](https://github.com/arkeos/Scholar-Atlas) | See on a map where the authors' institutions are and how they are linked | QGIS 3.22 or later |
 | [**IIIF Maps**](https://github.com/arkeos/iiif_maps) (prototype) | Open digitised maps from libraries and georeference them | QGIS 3.28 or later |
 
-All three work in Portuguese and English. Organizador de Artigos and Scholar Atlas also work in French.
+All three work in Portuguese and English. PaperGrove and Scholar Atlas also work in French.
 
-## Organizador de Artigos
+## PaperGrove
 
-[![Organizador de Artigos: topics on the left, articles in the middle, PDF preview on the right](https://raw.githubusercontent.com/arkeos/organizador-de-artigos/HEAD/docs/screenshot.png)](https://github.com/arkeos/organizador-de-artigos)
+[![PaperGrove: topics on the left, articles in the middle, PDF preview on the right](https://raw.githubusercontent.com/arkeos/PaperGrove/HEAD/docs/screenshot.png)](https://github.com/arkeos/PaperGrove)
+
+Until December 2026 it was called Organizador de Artigos.
 
 - Groups the articles by topic and previews each one
 - Completes the references with data from CrossRef
@@ -31,7 +33,7 @@ All three work in Portuguese and English. Organizador de Artigos and Scholar Atl
 - Reads scanned PDFs (OCR) and searches the full text
 - Finds duplicates and keeps your notes and tags
 
-[Download](https://github.com/arkeos/organizador-de-artigos/releases) (test versions) · [Documentation, in Portuguese](https://github.com/arkeos/organizador-de-artigos#readme)
+[Download](https://github.com/arkeos/PaperGrove/releases) (test versions) · [Documentation, in Portuguese](https://github.com/arkeos/PaperGrove#readme)
 
 ## Scholar Atlas
 
@@ -55,4 +57,4 @@ A prototype, still changing.
 
 ## Say hello
 
-Found a bug, have an idea, or just want to tell me how you use them? Write to me in the issues of [Organizador de Artigos](https://github.com/arkeos/organizador-de-artigos/issues), [Scholar Atlas](https://github.com/arkeos/Scholar-Atlas/issues) or [IIIF Maps](https://github.com/arkeos/iiif_maps/issues), in Portuguese, English or French.
+Found a bug, have an idea, or just want to tell me how you use them? Write to me in the issues of [PaperGrove](https://github.com/arkeos/PaperGrove/issues), [Scholar Atlas](https://github.com/arkeos/Scholar-Atlas/issues) or [IIIF Maps](https://github.com/arkeos/iiif_maps/issues), in Portuguese, English or French.

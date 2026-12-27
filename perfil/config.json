@@ -10,7 +10,7 @@
   ],
   "sobre": "I put folders of articles in order, map where they come from, and bring digitised old maps into QGIS.",
   "projetos": [
-    ["Organizador de Artigos", "arkeos/organizador-de-artigos"],
+    ["PaperGrove", "arkeos/PaperGrove"],
     ["Scholar Atlas", "arkeos/Scholar-Atlas"],
     ["IIIF Maps", "arkeos/iiif_maps", "iiif_maps/metadata.txt"]
   ]
